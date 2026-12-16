@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16T00:34:22Z",
+  "updated": "2026-12-16T15:30:29Z",
   "models": {
     "openai/gpt-oss-120b": "complete",
     "qwen/qwen3.8-27b": "complete",
     "openai/gpt-oss-20b": "complete",
-    "gemini-3.8-flash": "skipped: probe HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at "
+    "gemini-3.8-flash": "skipped: probe HTTP 402: [{\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds c"
   }
 }
