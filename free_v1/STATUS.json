@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:06:19Z",
+  "updated": "2026-12-18T10:40:45Z",
   "models": {
     "openai/gpt-oss-120b": "complete",
     "qwen/qwen3.8-27b": "complete",
